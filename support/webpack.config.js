@@ -1,5 +1,6 @@
 
 module.exports = {
+  name: 'default',
   entry: './lib/index.js',
   output: {
     library: 'io',
