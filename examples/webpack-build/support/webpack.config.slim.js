@@ -4,12 +4,8 @@ var webpack = require('webpack');
 module.exports = {
   entry: './lib/index.js',
   output: {
-    path: './dist',
+    path: require('path').join(__dirname, '../dist'),
     filename: 'app.slim.js'
-  },
-  externals: {
-    // replace JSON polyfill (IE6/IE7) with global JSON object
-    json3: 'JSON'
   },
   // generate sourcemap
   devtool: 'source-map',
